@@ -1,0 +1,31 @@
+<div class="container">
+    <div class="card">
+        <h4 style="background: cadetblue;">Lista de paises</h4>
+    </div>
+    <div class="card-body">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th scope="col">País</th>
+                    <th scope="col">Capital</th>
+                    <th scope="col">Continente</th>
+                    <th scope="col">Población</th>
+                    <th scope="col">Moneda</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let p of listPaises">
+                    <th>{{ p.name.official }}</th>
+                    <td>{{ p.capital }}</td>
+                    <td>{{ p.continents }}</td>
+                    <td>{{ p.population }}</td>
+                    <td>
+                        <li *ngFor="let m of moneda(p.currencies)">
+                            {{m}}</li>
+                        </td>
+                </tr>
+            </tbody>
+            
+        </table>
+    </div>
+</div>

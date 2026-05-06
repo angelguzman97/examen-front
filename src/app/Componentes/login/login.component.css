@@ -1,0 +1,23 @@
+.body{
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    margin: auto;
+}
+
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    height: 100vh;
+}
+
+.ancho{
+    width: 80%;
+}
+
+.input{
+    width: 100%;
+}
+

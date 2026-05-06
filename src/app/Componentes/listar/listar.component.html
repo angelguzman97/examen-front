@@ -1,0 +1,21 @@
+<div class="container">
+    <h4 style="background: cadetblue;">Lista de usuarios</h4>
+    <table class="table" style="margin-top: 50px;">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">Nombre</th>
+                <th scope="col">Correo</th>
+                <th scope="col">Dirección</th>
+            </tr>
+        </thead>
+        <tbody *ngFor="let u of usuarios">
+            <tr>
+                <th scope="row">{{u.id}}</th>
+                <td>{{u.name}}k</td>
+                <td>{{u.correo}}</td>
+                <td>{{u.direccion}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
